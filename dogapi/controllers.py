@@ -3,8 +3,8 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
-from .models import Breed, Dog
-from .serializers import BreedSerializer, DogSerializer
+from dogapi.models import Breed, Dog
+from dogapi.serializers import BreedSerializer, DogSerializer
 
 
 class DogList(APIView):
